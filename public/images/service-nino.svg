@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F8F6EF"/>
+  <g fill="#1E4B37" opacity="0.12">
+    <circle cx="300" cy="320" r="170"/>
+    <circle cx="920" cy="610" r="210"/>
+  </g>
+  <g fill="#151515" fill-opacity="0.86">
+    <text x="120" y="220" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI" font-size="18" letter-spacing="6">SERVICIO</text>
+    <text x="120" y="285" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI" font-size="44" font-weight="700">Corte nino</text>
+    <text x="120" y="335" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI" font-size="20" fill-opacity="0.68">
+      Placeholder local: /public/images/service-nino.svg
+    </text>
+  </g>
+</svg>
