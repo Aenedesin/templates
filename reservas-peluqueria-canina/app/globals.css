@@ -1,11 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --color-primary: #2b6a5a;
-  --color-secondary: #f2b880;
-  --color-accent: #ffe8b6;
-  --color-background: #fff9f2;
-  --color-text: #1f2a2e;
+  --color-primary: #2e7d6b;
+  --color-secondary: #f2c1a0;
+  --color-accent: #ffe7c6;
+  --color-background: #fff7f0;
+  --color-text: #1b2b2a;
+
+  /* RGB helpers for consistent alpha colors */
+  --color-primary-rgb: 46, 125, 107;
+  --color-text-rgb: 27, 43, 42;
 }
 
 @theme inline {
@@ -22,8 +26,8 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(circle at top left, rgba(242, 184, 128, 0.26), transparent 34%),
-    radial-gradient(circle at top right, rgba(43, 106, 90, 0.12), transparent 30%),
+    radial-gradient(circle at top left, rgba(242, 193, 160, 0.24), transparent 36%),
+    radial-gradient(circle at top right, rgba(46, 125, 107, 0.1), transparent 32%),
     var(--color-background);
   color: var(--color-text);
   font-family: var(--font-manrope), sans-serif;
@@ -47,9 +51,9 @@ button {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(21, 21, 21, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(21, 21, 21, 0.03) 1px, transparent 1px);
-  background-size: 34px 34px;
+    linear-gradient(rgba(27, 43, 42, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 43, 42, 0.02) 1px, transparent 1px);
+  background-size: 44px 44px;
   content: "";
   mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.95), transparent);
   pointer-events: none;
@@ -58,23 +62,23 @@ button {
 .section-surface {
   background: linear-gradient(
     180deg,
-    rgba(255, 255, 255, 0.68),
-    rgba(255, 255, 255, 0.38)
+    rgba(255, 255, 255, 0.7),
+    rgba(255, 255, 255, 0.42)
   );
 }
 
 .badge-chip {
   display: inline-flex;
   align-items: center;
-  border: 1px solid rgba(31, 42, 46, 0.08);
+  border: 1px solid rgba(var(--color-text-rgb), 0.08);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.9);
   padding: 0.78rem 1rem;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
-  box-shadow: 0 16px 40px rgba(31, 42, 46, 0.08);
+  box-shadow: 0 14px 36px rgba(var(--color-text-rgb), 0.07);
 }
 
 .glass-panel {
@@ -100,16 +104,16 @@ button {
 .btn-primary {
   background: var(--color-primary);
   color: white;
-  box-shadow: 0 24px 60px rgba(43, 106, 90, 0.22);
+  box-shadow: 0 22px 60px rgba(var(--color-primary-rgb), 0.22);
 }
 
 .btn-primary:hover {
-  background: #24594c;
+  background: #296e5f;
 }
 
 .btn-secondary {
-  border: 1px solid rgba(31, 42, 46, 0.1);
-  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(var(--color-text-rgb), 0.1);
+  background: rgba(255, 255, 255, 0.82);
   color: var(--color-text);
 }
 
@@ -123,22 +127,22 @@ button {
 }
 
 .btn-accent:hover {
-  background: #ddcb92;
+  background: #ffdda9;
 }
 
 .field {
   width: 100%;
-  border: 1px solid rgba(21, 21, 21, 0.1);
+  border: 1px solid rgba(var(--color-text-rgb), 0.1);
   border-radius: 18px;
-  background: rgba(248, 246, 239, 0.78);
+  background: rgba(255, 255, 255, 0.86);
   padding: 0.95rem 1rem;
   color: var(--color-text);
   outline: none;
 }
 
 .field:focus {
-  border-color: rgba(30, 75, 55, 0.42);
-  box-shadow: 0 0 0 4px rgba(30, 75, 55, 0.08);
+  border-color: rgba(var(--color-primary-rgb), 0.45);
+  box-shadow: 0 0 0 4px rgba(var(--color-primary-rgb), 0.1);
 }
 
 @media (max-width: 640px) {
