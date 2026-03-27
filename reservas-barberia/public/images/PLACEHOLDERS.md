@@ -1,6 +1,6 @@
-# Imagenes del template
+# Imagenes del template (Barberia)
 
-Este template **no incluye fotos**. Para mantenerlo reutilizable y liviano, las rutas quedan preparadas para que reemplaces facilmente por fotos reales.
+Este proyecto no incluye fotos. Solo referencia rutas locales en `/public/images` para que reemplaces facil por fotografias reales.
 
 ## Rutas usadas por defecto
 
@@ -24,4 +24,5 @@ Este template **no incluye fotos**. Para mantenerlo reutilizable y liviano, las 
 ## Recomendacion
 
 - Usa JPG o WebP.
-- Mantén los mismos nombres para no tocar el codigo.
+- Manten los mismos nombres para no tocar el codigo.
+

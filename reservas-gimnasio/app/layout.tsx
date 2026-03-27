@@ -1,17 +1,17 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Bebas_Neue, Space_Grotesk } from "next/font/google";
 
 import "./globals.css";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const space = Space_Grotesk({
+  variable: "--font-space",
   subsets: ["latin"],
 });
 
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
+const bebas = Bebas_Neue({
+  variable: "--font-bebas",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400"],
 });
 
 export const metadata: Metadata = {
@@ -27,7 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
-      <body className={`${manrope.variable} ${cormorant.variable} antialiased`}>
+      <body className={`${space.variable} ${bebas.variable} antialiased`}>
         {children}
       </body>
     </html>

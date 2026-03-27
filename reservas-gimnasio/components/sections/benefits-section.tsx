@@ -29,13 +29,13 @@ export function BenefitsSection() {
             return (
               <article
                 key={benefit.id}
-                className="rounded-[30px] border border-black/6 bg-white p-7 shadow-[0_18px_55px_rgba(21,21,21,0.06)] transition duration-300 hover:-translate-y-1"
+                className="rounded-[var(--radius-xl)] border border-white/12 bg-black/25 p-7 shadow-[0_18px_70px_rgba(0,0,0,0.45)] backdrop-blur transition duration-300 hover:-translate-y-1 hover:bg-black/35"
               >
-                <span className="inline-flex rounded-2xl bg-[color:rgba(30,75,55,0.08)] p-3 text-[var(--color-primary)]">
+                <span className="inline-flex rounded-2xl border border-white/10 bg-black/35 p-3 text-[var(--color-accent)]">
                   <Icon size={22} />
                 </span>
-                <h3 className="mt-5 text-xl font-semibold">{benefit.title}</h3>
-                <p className="mt-3 text-sm leading-7 text-[color:rgba(21,21,21,0.68)]">
+                <h3 className="mt-5 text-xl font-semibold text-white">{benefit.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-white/75">
                   {benefit.description}
                 </p>
               </article>

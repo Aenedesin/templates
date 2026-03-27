@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { CheckCircle2, MessageCircle } from "lucide-react";
+import { CheckCircle2, MessageCircle, Sparkles } from "lucide-react";
 
 import { services } from "@/config/services";
 import {
@@ -70,10 +70,27 @@ export function ReservationForm() {
 
   return (
     <form
-      className="rounded-[32px] border border-black/6 bg-white p-6 shadow-[0_22px_70px_rgba(21,21,21,0.08)] sm:p-8"
+      className="rounded-[var(--radius-2xl)] border border-black/6 bg-white/88 p-6 shadow-[var(--shadow-soft)] backdrop-blur sm:p-8"
       onSubmit={handleSubmit}
       noValidate
     >
+      <div className="mb-6 flex items-start justify-between gap-4">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-secondary)]">
+            Reservas
+          </p>
+          <h3 className="mt-2 font-display text-3xl leading-tight text-[var(--color-text)]">
+            Prepara tu solicitud
+          </h3>
+          <p className="mt-2 text-sm leading-7 text-[color:rgba(21,21,21,0.68)]">
+            Te tomara menos de un minuto. Al final puedes enviarla directo por WhatsApp.
+          </p>
+        </div>
+        <span className="hidden rounded-full border border-black/6 bg-[color:rgba(233,217,166,0.55)] px-4 py-2 text-xs font-semibold text-[color:rgba(21,21,21,0.74)] sm:inline-flex">
+          Sin pagos online
+        </span>
+      </div>
+
       <div className="grid gap-5 sm:grid-cols-2">
         <FormField
           label="Nombre"
@@ -119,27 +136,30 @@ export function ReservationForm() {
           onChange={handleChange}
           error={errors.time}
         />
-        <div className="flex items-end rounded-[24px] border border-dashed border-[color:rgba(30,75,55,0.18)] bg-[color:rgba(30,75,55,0.04)] p-5">
-          <p className="text-sm leading-7 text-[color:rgba(21,21,21,0.7)]">
-            Consejo:
-            <span className="block font-semibold text-[var(--color-primary)]">
-              Si tienes duda, prepara la solicitud y enviala por WhatsApp.
+        <div className="flex items-end rounded-[24px] border border-[color:rgba(30,75,55,0.14)] bg-[color:rgba(30,75,55,0.05)] p-5">
+          <div className="flex items-start gap-3">
+            <span className="mt-0.5 inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-white/70 text-[var(--color-primary)]">
+              <Sparkles size={18} />
             </span>
-          </p>
+            <p className="text-sm leading-7 text-[color:rgba(21,21,21,0.72)]">
+              Si tienes dudas, deja el horario aproximado.
+              <span className="block font-semibold text-[var(--color-primary)]">
+                Te respondemos rapido para confirmar.
+              </span>
+            </p>
+          </div>
         </div>
       </div>
 
       <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <button
           type="submit"
-          className="btn-primary justify-center disabled:opacity-70"
+          className="btn-primary focus-ring justify-center disabled:opacity-70"
           disabled={isPending}
         >
           {isPending ? "Preparando..." : "Preparar reserva"}
         </button>
-        <p className="text-sm text-[color:rgba(21,21,21,0.58)]">
-          Sin backend por ahora.
-        </p>
+        <p className="text-sm text-[color:rgba(21,21,21,0.58)]">Respuesta por WhatsApp.</p>
       </div>
 
       {success ? (
@@ -256,5 +276,9 @@ function SelectField({
 }
 
 function ErrorText({ message }: { message: string }) {
-  return <p className="mt-2 text-sm text-[#9d2f2f]">{message}</p>;
+  return (
+    <p className="mt-2 text-sm text-[#8a2e2e]">
+      {message}
+    </p>
+  );
 }

@@ -1,52 +1,30 @@
-# Urban Barber Club (Template)
+# Templates de Reservas (Monorepo)
 
-Landing page premium de barberia construida con Next.js (App Router) + TypeScript + Tailwind CSS, pensada como **template reutilizable** para multiples clientes.
+Este repositorio contiene **3 proyectos Next.js independientes**, cada uno listo para ejecutarse y desplegarse en Vercel.
+
+- `reservas-barberia` (barberia)
+- `reservas-gimnasio` (gimnasio)
+- `reservas-peluqueria-canina` (peluqueria canina)
 
 ## Requisitos
 
 - Node.js `>= 18.18`
 
-## Desarrollo
+## Ejecutar localmente
+
+Entra a la carpeta del proyecto y ejecuta:
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build (Vercel)
+## Despliegue en Vercel
 
-```bash
-npm run build
-```
+Crea **un proyecto por carpeta** y configura:
 
-En Vercel:
-
-- Root Directory: `/`
+- Root Directory: `reservas-barberia` o `reservas-gimnasio` o `reservas-peluqueria-canina`
 - Output Directory: (vacio)
 - Framework: Next.js (auto-detect)
 
-## Configuracion editable
-
-Todos los textos y datos comerciales estan en `config/`:
-
-- `config/site.ts` (nombre, logo, horarios, direccion, WhatsApp, redes)
-- `config/services.ts` (servicios y precios)
-- `config/benefits.ts` (beneficios)
-- `config/gallery.ts` (imagenes de galeria)
-- `config/testimonials.ts` (testimonios)
-
-## Imagenes
-
-El template **no incluye fotos**. Solo referencia rutas locales en `/public/images`.
-
-Lista de nombres esperados en `public/images/PLACEHOLDERS.md`.
-
-## Colores
-
-La paleta esta centralizada como variables CSS en `app/globals.css`:
-
-- `--color-primary`
-- `--color-secondary`
-- `--color-accent`
-- `--color-background`
-- `--color-text`
+No uses `vercel.json` legacy ni builders antiguos.

@@ -15,6 +15,12 @@ npm run dev
 npm run build
 ```
 
+## Despliegue en Vercel
+
+- Root Directory: `reservas-gimnasio`
+- Output Directory: (vacio)
+- Framework: Next.js (auto-detect)
+
 ## Configuracion
 
 - `config/site.ts` (branding, WhatsApp, horarios, direccion)

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Coffee, Menu, X } from "lucide-react";
 
 import { siteConfig } from "@/config/site";
 
@@ -27,10 +27,13 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-black/5 bg-[color:rgba(248,246,239,0.82)] backdrop-blur-xl">
-      <div className="border-b border-black/5 bg-white/60">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-[color:rgba(21,21,21,0.68)] sm:px-6 lg:px-8">
-          <span>Cafe gratis</span>
+    <header className="sticky top-0 z-50 border-b border-black/5 bg-[color:rgba(248,246,239,0.76)] backdrop-blur-xl shadow-[0_10px_40px_rgba(21,21,21,0.06)]">
+      <div className="border-b border-black/5 bg-white/55">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-[color:rgba(21,21,21,0.7)] sm:px-6 lg:px-8">
+          <span className="inline-flex items-center gap-2">
+            <Coffee size={14} className="text-[var(--color-secondary)]" />
+            Cafe gratis
+          </span>
           <span className="hidden sm:inline">{siteConfig.hoursLabel}</span>
         </div>
       </div>
@@ -50,7 +53,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-[color:rgba(21,21,21,0.74)] transition hover:text-[var(--color-primary)]"
+              className="relative text-sm font-medium text-[color:rgba(21,21,21,0.76)] transition hover:text-[var(--color-primary)] after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-0 after:rounded-full after:bg-[var(--color-accent)] after:transition-all hover:after:w-full"
             >
               {item.label}
             </a>
@@ -59,12 +62,12 @@ export function Header() {
 
         <div className="flex items-center gap-3">
           <a href="#reservas" className="btn-primary hidden sm:inline-flex">
-            Reservar
+            Reservar ahora
           </a>
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white/70 text-[var(--color-primary)] shadow-[0_14px_30px_rgba(30,75,55,0.12)] lg:hidden"
+            className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white/70 text-[var(--color-primary)] shadow-[0_14px_30px_rgba(30,75,55,0.12)] lg:hidden"
             aria-label="Abrir menu"
           >
             <Menu size={18} />
@@ -92,7 +95,7 @@ export function Header() {
               </div>
               <button
                 type="button"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white text-[var(--color-primary)]"
+                className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white text-[var(--color-primary)]"
                 aria-label="Cerrar menu"
                 onClick={() => setOpen(false)}
               >

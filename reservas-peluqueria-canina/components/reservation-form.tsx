@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { CheckCircle2, MessageCircle } from "lucide-react";
+import { CheckCircle2, MessageCircle, Sparkles } from "lucide-react";
 
 import { services } from "@/config/services";
 import {
@@ -35,7 +35,9 @@ export function ReservationForm() {
   const activeServices = services.filter((service) => service.active !== false);
 
   const handleChange = (
-    event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
+    event: React.ChangeEvent<
+      HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+    >,
   ) => {
     const { value } = event.target;
     const name = event.target.name as keyof ReservationFormValues;
@@ -78,13 +80,30 @@ export function ReservationForm() {
 
   return (
     <form
-      className="rounded-[32px] border border-black/6 bg-white p-6 shadow-[0_22px_70px_rgba(31,42,46,0.08)] sm:p-8"
+      className="rounded-[var(--radius-2xl)] border border-black/6 bg-white/88 p-6 shadow-[var(--shadow-soft)] backdrop-blur sm:p-8"
       onSubmit={handleSubmit}
       noValidate
     >
+      <div className="mb-6 flex items-start justify-between gap-4">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[color:rgba(var(--color-primary-rgb),0.85)]">
+            Reservas
+          </p>
+          <h3 className="mt-2 font-display text-3xl leading-tight text-[var(--color-text)]">
+            Reserva para tu mascota
+          </h3>
+          <p className="mt-2 text-sm leading-7 text-[color:rgba(var(--color-text-rgb),0.72)]">
+            Prepara la solicitud y enviala por WhatsApp para confirmar.
+          </p>
+        </div>
+        <span className="hidden rounded-full border border-black/6 bg-[color:rgba(253,230,207,0.7)] px-4 py-2 text-xs font-semibold text-[color:rgba(var(--color-text-rgb),0.74)] sm:inline-flex">
+          Atencion cuidadosa
+        </span>
+      </div>
+
       <div className="grid gap-5 sm:grid-cols-2">
         <FormField
-          label="Nombre del dueño"
+          label="Nombre del dueno"
           name="ownerName"
           value={values.ownerName}
           onChange={handleChange}
@@ -116,20 +135,22 @@ export function ReservationForm() {
           placeholder="Ej. Luna"
           error={errors.petName}
         />
+
         <SelectField
-          label="Tamaño"
+          label="Tamano"
           name="petSize"
           value={values.petSize}
           onChange={handleChange}
           error={errors.petSize}
           options={[
-            { value: "pequeno", label: "Pequeño" },
+            { value: "pequeno", label: "Pequeno" },
             { value: "mediano", label: "Mediano" },
             { value: "grande", label: "Grande" },
             { value: "nervioso", label: "Mascota nerviosa (manejo especial)" },
           ]}
-          placeholder="Selecciona el tamaño"
+          placeholder="Selecciona el tamano"
         />
+
         <SelectField
           label="Servicio"
           name="serviceId"
@@ -142,6 +163,7 @@ export function ReservationForm() {
           }))}
           placeholder="Selecciona un servicio"
         />
+
         <FormField
           label="Fecha"
           name="date"
@@ -158,10 +180,27 @@ export function ReservationForm() {
           onChange={handleChange}
           error={errors.time}
         />
+
+        <div className="flex items-end rounded-[26px] border border-black/6 bg-[color:rgba(var(--color-primary-rgb),0.05)] p-5 sm:col-span-2">
+          <div className="flex items-start gap-3">
+            <span className="mt-0.5 inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-white/70 text-[var(--color-primary)]">
+              <Sparkles size={18} />
+            </span>
+            <p className="text-sm leading-7 text-[color:rgba(var(--color-text-rgb),0.72)]">
+              Si tu mascota es nerviosa, cuentanoslo en comentarios.
+              <span className="block font-semibold text-[var(--color-primary)]">
+                Ajustamos el manejo para que sea una buena experiencia.
+              </span>
+            </p>
+          </div>
+        </div>
       </div>
 
       <div className="mt-5">
-        <label htmlFor="comments" className="mb-2 block text-sm font-medium text-[var(--color-text)]">
+        <label
+          htmlFor="comments"
+          className="mb-2 block text-sm font-medium text-[var(--color-text)]"
+        >
           Comentarios (opcional)
         </label>
         <textarea
@@ -170,7 +209,7 @@ export function ReservationForm() {
           value={values.comments ?? ""}
           onChange={handleChange}
           rows={4}
-          placeholder="Ej. Es su primera vez, es un poco nerviosa, tiene pelaje largo."
+          placeholder="Ej. Primera vez, es un poco nerviosa, pelaje largo."
           className="field min-h-[120px] resize-none"
         />
         {errors.comments ? <ErrorText message={errors.comments} /> : null}
@@ -179,19 +218,19 @@ export function ReservationForm() {
       <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <button
           type="submit"
-          className="btn-primary justify-center disabled:opacity-70"
+          className="btn-primary focus-ring justify-center disabled:opacity-70"
           disabled={isPending}
         >
           {isPending ? "Preparando..." : "Preparar reserva"}
         </button>
-        <p className="text-sm text-[color:rgba(31,42,46,0.6)]">
-          Confirmacion via WhatsApp (sin backend por ahora).
+        <p className="text-sm text-[color:rgba(var(--color-text-rgb),0.6)]">
+          Confirmacion por WhatsApp.
         </p>
       </div>
 
       {success ? (
         <div className="mt-6 grid gap-4">
-          <div className="flex items-start gap-3 rounded-3xl border border-[color:rgba(43,106,90,0.18)] bg-[color:rgba(43,106,90,0.08)] p-4 text-sm text-[var(--color-primary)]">
+          <div className="flex items-start gap-3 rounded-3xl border border-[color:rgba(var(--color-primary-rgb),0.18)] bg-[color:rgba(var(--color-primary-rgb),0.08)] p-4 text-sm text-[var(--color-primary)]">
             <CheckCircle2 className="mt-0.5 shrink-0" size={18} />
             <p>{success}</p>
           </div>
@@ -200,7 +239,7 @@ export function ReservationForm() {
               href={whatsAppHref}
               target="_blank"
               rel="noreferrer"
-              className="btn-accent justify-center"
+              className="btn-accent focus-ring justify-center"
             >
               <MessageCircle size={18} />
               Enviar por WhatsApp
@@ -218,7 +257,9 @@ type BaseFieldProps = {
   value: string;
   error?: string;
   onChange: (
-    event: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>,
+    event: React.ChangeEvent<
+      HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement
+    >,
   ) => void;
 };
 
@@ -238,7 +279,10 @@ function FormField({
 }: FormFieldProps) {
   return (
     <div>
-      <label htmlFor={name} className="mb-2 block text-sm font-medium text-[var(--color-text)]">
+      <label
+        htmlFor={name}
+        className="mb-2 block text-sm font-medium text-[var(--color-text)]"
+      >
         {label}
       </label>
       <input
@@ -274,10 +318,19 @@ function SelectField({
 }: SelectFieldProps) {
   return (
     <div>
-      <label htmlFor={name} className="mb-2 block text-sm font-medium text-[var(--color-text)]">
+      <label
+        htmlFor={name}
+        className="mb-2 block text-sm font-medium text-[var(--color-text)]"
+      >
         {label}
       </label>
-      <select id={name} name={name} value={value} onChange={onChange} className="field">
+      <select
+        id={name}
+        name={name}
+        value={value}
+        onChange={onChange}
+        className="field"
+      >
         <option value="">{placeholder}</option>
         {options.map((option) => (
           <option key={option.value} value={option.value}>
@@ -291,5 +344,6 @@ function SelectField({
 }
 
 function ErrorText({ message }: { message: string }) {
-  return <p className="mt-2 text-sm text-[#9d2f2f]">{message}</p>;
+  return <p className="mt-2 text-sm text-[#8a2e2e]">{message}</p>;
 }
+

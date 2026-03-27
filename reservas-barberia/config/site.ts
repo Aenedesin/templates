@@ -5,6 +5,7 @@ const navItems: NavItem[] = [
   { label: "Servicios", href: "#servicios" },
   { label: "Reservas", href: "#reservas" },
   { label: "Galeria", href: "#galeria" },
+  { label: "FAQ", href: "#faq" },
   { label: "Contacto", href: "#contacto" },
 ];
 

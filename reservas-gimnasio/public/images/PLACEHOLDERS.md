@@ -1,6 +1,6 @@
 # Imagenes del template (Gimnasio)
 
-Este proyecto **no incluye fotos**. Solo referencia rutas locales en `/public/images` para que reemplaces facil por fotografias reales.
+Este proyecto no incluye fotos. Solo referencia rutas locales en `/public/images` para que reemplaces facil por fotografias reales.
 
 ## Rutas usadas por defecto
 
@@ -21,4 +21,5 @@ Este proyecto **no incluye fotos**. Solo referencia rutas locales en `/public/im
 ## Recomendacion
 
 - Usa JPG o WebP.
-- Mantén los mismos nombres para no tocar el codigo.
+- Manten los mismos nombres para no tocar el codigo.
+

@@ -27,7 +27,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-black/6 bg-[color:rgba(255,249,242,0.86)] backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-black/6 bg-[color:rgba(255,247,240,0.78)] backdrop-blur-xl shadow-[0_12px_40px_rgba(var(--color-text-rgb),0.06)]">
       <div className="border-b border-black/6 bg-white/70">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 text-xs font-semibold uppercase tracking-[0.24em] text-[color:rgba(31,42,46,0.72)] sm:px-6 lg:px-8">
           <span>{siteConfig.topBannerLeft}</span>
@@ -50,7 +50,7 @@ export function Header() {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-[color:rgba(21,21,21,0.74)] transition hover:text-[var(--color-primary)]"
+              className="relative text-sm font-medium text-[color:rgba(var(--color-text-rgb),0.74)] transition hover:text-[var(--color-primary)] after:absolute after:-bottom-2 after:left-0 after:h-[2px] after:w-0 after:rounded-full after:bg-[var(--color-secondary)] after:transition-all hover:after:w-full"
             >
               {item.label}
             </a>
@@ -72,7 +72,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white/70 text-[var(--color-primary)] shadow-[0_14px_30px_rgba(30,75,55,0.12)] lg:hidden"
+            className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white/70 text-[var(--color-primary)] shadow-[0_14px_30px_rgba(var(--color-text-rgb),0.1)] lg:hidden"
             aria-label="Abrir menu"
           >
             <Menu size={18} />
@@ -88,7 +88,7 @@ export function Header() {
             aria-label="Cerrar menu"
             onClick={() => setOpen(false)}
           />
-          <div className="absolute right-0 top-0 h-full w-[86%] max-w-sm bg-[var(--color-background)] p-6 shadow-[0_30px_90px_rgba(21,21,21,0.26)]">
+          <div className="absolute right-0 top-0 h-full w-[86%] max-w-sm border-l border-black/6 bg-[var(--color-background)] p-6 shadow-[0_30px_90px_rgba(var(--color-text-rgb),0.18)]">
             <div className="flex items-center justify-between">
               <div className="flex flex-col">
                 <span className="font-display text-2xl text-[var(--color-primary)]">
@@ -100,7 +100,7 @@ export function Header() {
               </div>
               <button
                 type="button"
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white text-[var(--color-primary)]"
+                className="focus-ring inline-flex h-11 w-11 items-center justify-center rounded-full border border-black/8 bg-white text-[var(--color-primary)]"
                 aria-label="Cerrar menu"
                 onClick={() => setOpen(false)}
               >

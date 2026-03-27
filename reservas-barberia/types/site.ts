@@ -34,6 +34,12 @@ export type Testimonial = {
   avatar?: string;
 };
 
+export type FaqItem = {
+  id: string;
+  question: string;
+  answer: string;
+};
+
 export type Benefit = {
   id: string;
   title: string;

@@ -3,20 +3,26 @@
 :root {
   --color-primary: #2e7d6b;
   --color-secondary: #f2c1a0;
-  --color-accent: #ffe7c6;
+  --color-accent: #fde6cf;
   --color-background: #fff7f0;
   --color-text: #1b2b2a;
 
   /* RGB helpers for consistent alpha colors */
   --color-primary-rgb: 46, 125, 107;
   --color-text-rgb: 27, 43, 42;
+
+  --radius-xl: 30px;
+  --radius-2xl: 40px;
+
+  --shadow-soft: 0 16px 55px rgba(var(--color-text-rgb), 0.08);
+  --shadow-lift: 0 26px 90px rgba(var(--color-text-rgb), 0.14);
 }
 
 @theme inline {
   --color-background: var(--color-background);
   --color-foreground: var(--color-text);
-  --font-sans: var(--font-manrope);
-  --font-display: var(--font-cormorant);
+  --font-sans: var(--font-nunito);
+  --font-display: var(--font-fraunces);
 }
 
 html {
@@ -26,11 +32,12 @@ html {
 body {
   min-height: 100vh;
   background:
-    radial-gradient(circle at top left, rgba(242, 193, 160, 0.24), transparent 36%),
-    radial-gradient(circle at top right, rgba(46, 125, 107, 0.1), transparent 32%),
+    radial-gradient(circle at 14% 10%, rgba(242, 193, 160, 0.26), transparent 38%),
+    radial-gradient(circle at 88% 14%, rgba(46, 125, 107, 0.1), transparent 34%),
+    radial-gradient(circle at 70% 86%, rgba(253, 230, 207, 0.55), transparent 38%),
     var(--color-background);
   color: var(--color-text);
-  font-family: var(--font-manrope), sans-serif;
+  font-family: var(--font-nunito), sans-serif;
 }
 
 a,
@@ -41,6 +48,32 @@ button {
     color 180ms ease,
     transform 180ms ease,
     opacity 180ms ease;
+}
+
+.focus-ring:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(var(--color-primary-rgb), 0.16);
+}
+
+.animate-rise {
+  animation: rise 700ms cubic-bezier(0.2, 0.9, 0.2, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-rise {
+    animation: none;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 .hero-shell {

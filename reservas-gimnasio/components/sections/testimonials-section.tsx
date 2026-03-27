@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { Star } from "lucide-react";
+import { Quote, Star } from "lucide-react";
 
 import { testimonials } from "@/config/testimonials";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -19,8 +19,9 @@ export function TestimonialsSection() {
           {testimonials.map((testimonial) => (
             <article
               key={testimonial.id}
-              className="rounded-[30px] border border-white/10 bg-white/6 p-7 shadow-[0_18px_55px_rgba(0,0,0,0.35)]"
+              className="group relative overflow-hidden rounded-[var(--radius-xl)] border border-white/12 bg-black/25 p-7 shadow-[0_22px_80px_rgba(0,0,0,0.5)] backdrop-blur"
             >
+              <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-[color:rgba(245,158,11,0.18)] blur-3xl transition duration-500 group-hover:opacity-80" />
               <div className="flex items-center justify-between gap-4">
                 <div className="flex gap-1 text-[var(--color-accent)]">
                   {Array.from({ length: testimonial.rating }).map((_, index) => (
@@ -44,9 +45,14 @@ export function TestimonialsSection() {
                 ) : null}
               </div>
 
-              <p className="mt-5 text-base leading-8 text-white/78">
-                &ldquo;{testimonial.comment}&rdquo;
-              </p>
+              <div className="mt-5 flex items-start gap-3">
+                <span className="mt-1 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-black/35 text-[var(--color-accent)]">
+                  <Quote size={18} />
+                </span>
+                <p className="text-base leading-8 text-white/78">
+                  &ldquo;{testimonial.comment}&rdquo;
+                </p>
+              </div>
               <div className="mt-6">
                 <p className="text-lg font-semibold text-white">{testimonial.name}</p>
                 <p className="text-sm text-white/60">

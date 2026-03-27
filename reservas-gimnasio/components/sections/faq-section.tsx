@@ -1,5 +1,6 @@
 import { faq } from "@/config/faq";
 import { SectionHeading } from "@/components/ui/section-heading";
+import { ChevronDown } from "lucide-react";
 
 export function FaqSection() {
   return (
@@ -12,14 +13,19 @@ export function FaqSection() {
           align="center"
         />
 
-        <div className="mx-auto mt-12 max-w-3xl space-y-4">
+        <div className="mx-auto mt-12 grid max-w-3xl gap-4">
           {faq.map((item) => (
             <details
               key={item.id}
-              className="group rounded-[26px] border border-white/10 bg-white/6 p-6 shadow-[0_18px_55px_rgba(0,0,0,0.35)]"
+              className="group rounded-[var(--radius-xl)] border border-white/12 bg-black/25 p-6 shadow-[0_18px_70px_rgba(0,0,0,0.45)] backdrop-blur"
             >
-              <summary className="cursor-pointer list-none text-base font-semibold text-white">
-                {item.question}
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
+                <span className="text-base font-semibold text-white">
+                  {item.question}
+                </span>
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-2xl border border-white/12 bg-white/6 text-white transition group-open:rotate-180">
+                  <ChevronDown size={18} />
+                </span>
               </summary>
               <p className="mt-3 text-sm leading-7 text-white/75">
                 {item.answer}

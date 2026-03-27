@@ -17,12 +17,12 @@ export function GallerySection() {
         {galleryImages.map((image, index) => (
           <figure
             key={image.src}
-            className={`group relative overflow-hidden rounded-[30px] border border-black/6 shadow-[0_18px_50px_rgba(21,21,21,0.08)] ${
+            className={`group relative overflow-hidden rounded-[var(--radius-xl)] border border-black/6 bg-white/80 shadow-[var(--shadow-soft)] ${
               index === 0 ? "md:col-span-2" : ""
             }`}
           >
             <div
-              className={`relative bg-[color:rgba(21,21,21,0.04)] ${
+              className={`relative bg-white ${
                 index === 0 ? "h-[360px] sm:h-[460px]" : "h-[280px] sm:h-[320px]"
               }`}
             >
@@ -33,7 +33,7 @@ export function GallerySection() {
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover transition duration-500 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
             </div>
           </figure>
         ))}

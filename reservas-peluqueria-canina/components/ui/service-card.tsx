@@ -9,8 +9,8 @@ type ServiceCardProps = {
 
 export function ServiceCard({ service }: ServiceCardProps) {
   return (
-    <article className="group overflow-hidden rounded-[28px] border border-black/6 bg-white shadow-[0_20px_60px_rgba(21,21,21,0.08)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_30px_80px_rgba(30,75,55,0.14)]">
-      <div className="relative h-56 overflow-hidden bg-[color:rgba(21,21,21,0.04)]">
+    <article className="group overflow-hidden rounded-[var(--radius-xl)] border border-black/6 bg-white/88 shadow-[var(--shadow-soft)] transition duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-lift)]">
+      <div className="relative h-56 overflow-hidden bg-white">
         <Image
           src={service.image}
           alt={service.name}
@@ -19,9 +19,10 @@ export function ServiceCard({ service }: ServiceCardProps) {
           className="object-cover transition duration-500 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[var(--color-secondary)] via-[var(--color-accent)] to-transparent opacity-90" />
         {service.featured ? (
-          <span className="absolute left-4 top-4 rounded-full bg-[var(--color-accent)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-text)]">
-            Destacado
+          <span className="absolute left-4 top-4 rounded-full border border-black/10 bg-[var(--color-accent)] px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--color-text)] shadow-[0_16px_45px_rgba(var(--color-text-rgb),0.14)]">
+            Favorito
           </span>
         ) : null}
       </div>
@@ -32,21 +33,21 @@ export function ServiceCard({ service }: ServiceCardProps) {
             <h3 className="text-2xl font-semibold text-[var(--color-text)]">
               {service.name}
             </h3>
-            <p className="mt-2 text-sm leading-7 text-[color:rgba(21,21,21,0.68)]">
+            <p className="mt-2 text-sm leading-7 text-[color:rgba(var(--color-text-rgb),0.72)]">
               {service.description}
             </p>
           </div>
-          <span className="rounded-full bg-[color:rgba(30,75,55,0.08)] px-4 py-2 text-sm font-semibold text-[var(--color-primary)]">
+          <span className="shrink-0 rounded-full border border-[color:rgba(var(--color-primary-rgb),0.18)] bg-[color:rgba(var(--color-primary-rgb),0.08)] px-4 py-2 text-sm font-semibold text-[var(--color-primary)]">
             {service.price}
           </span>
         </div>
 
         <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-sm text-[color:rgba(21,21,21,0.6)]">
+          <div className="flex items-center gap-2 text-sm text-[color:rgba(var(--color-text-rgb),0.62)]">
             <Clock3 size={16} />
             <span>{service.duration}</span>
           </div>
-          <a href="#reservas" className="btn-secondary px-5 py-2 text-sm">
+          <a href="#reservas" className="btn-primary focus-ring px-5 py-2 text-sm">
             Reservar
           </a>
         </div>

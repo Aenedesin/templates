@@ -15,11 +15,17 @@ npm run dev
 npm run build
 ```
 
+## Despliegue en Vercel
+
+- Root Directory: `reservas-peluqueria-canina`
+- Output Directory: (vacio)
+- Framework: Next.js (auto-detect)
+
 ## Configuracion
 
 - `config/site.ts` (branding, WhatsApp, horarios, direccion)
 - `config/services.ts` (servicios de grooming)
-- `config/attention_types.ts` (tipos de atencion por tamaño/temperamento)
+- `config/attention_types.ts` (tipos de atencion por tamano/temperamento)
 - `config/benefits.ts` (beneficios)
 - `config/testimonials.ts` (testimonios)
 - `config/faq.ts` (preguntas frecuentes)
@@ -27,3 +33,4 @@ npm run build
 ## Imagenes
 
 Rutas locales esperadas en `public/images/PLACEHOLDERS.md`.
+

@@ -4,6 +4,33 @@ export function Footer() {
   return (
     <footer className="border-t border-black/6 bg-[var(--color-background)]">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="mb-12 rounded-[var(--radius-2xl)] border border-black/6 bg-white/70 p-7 shadow-[0_18px_55px_rgba(21,21,21,0.06)] sm:flex sm:items-center sm:justify-between">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--color-secondary)]">
+              {siteConfig.businessName}
+            </p>
+            <p className="mt-2 font-display text-3xl text-[var(--color-text)]">
+              Listo para tu proximo corte?
+            </p>
+            <p className="mt-2 text-sm text-[color:rgba(21,21,21,0.66)]">
+              Reserva en el formulario o confirma directo por WhatsApp.
+            </p>
+          </div>
+          <div className="mt-6 flex flex-col gap-3 sm:mt-0 sm:flex-row sm:items-center">
+            <a href="#reservas" className="btn-primary focus-ring justify-center">
+              Reservar ahora
+            </a>
+            <a
+              href={siteConfig.hero.secondaryCta.href}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary focus-ring justify-center"
+            >
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
         <div className="grid gap-10 lg:grid-cols-3">
           <div>
             <p className="font-display text-3xl text-[var(--color-primary)]">
