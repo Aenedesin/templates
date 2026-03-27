@@ -59,14 +59,18 @@ export const siteConfig: SiteConfig = {
       "Trabajamos con paciencia y tecnica para que tu mascota se sienta segura. Estilo prolijo, higiene y un proceso claro desde la reserva.",
   },
   finalCta: {
-    title: "Tu mascota merece un servicio con calma y cariño.",
+    title: "Tu mascota merece un servicio con calma y carino.",
     subtitle:
       "Prepara la solicitud de reserva o escribenos por WhatsApp. Te orientamos segun tamano, pelaje y servicio ideal.",
     primaryCta: { label: "Reservar ahora", href: "#reservas" },
-    secondaryCta: { label: "WhatsApp", href: getWhatsAppUrl(whatsappConfig.defaultMessage) },
+    secondaryCta: {
+      label: "WhatsApp",
+      href: getWhatsAppUrl(whatsappConfig.defaultMessage),
+    },
   },
   footer: {
     blurb:
-      "Grooming moderno, limpio y confiable. Servicios editables y flujo de reserva pensado para conversion.",
+      "Grooming moderno, limpio y confiable. Cuidado profesional para que tu mascota se sienta comoda y se vea preciosa.",
   },
 };
+

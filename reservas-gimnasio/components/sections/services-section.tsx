@@ -10,7 +10,7 @@ export function ServicesSection() {
       <SectionHeading
         eyebrow="Clases y sesiones"
         title="Entrenamiento para todos los niveles."
-        description="Selecciona una clase grupal o agenda una sesion 1:1. Todo es editable desde configuracion."
+        description="Elige una clase grupal o agenda una sesion 1:1 con un entrenador."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">

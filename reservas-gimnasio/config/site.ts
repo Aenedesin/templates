@@ -73,6 +73,6 @@ export const siteConfig: SiteConfig = {
   },
   footer: {
     blurb:
-      "Gimnasio urbano moderno. Clases, sesiones y planes editables. Template listo para conversion y despliegue en Vercel.",
+      "Gimnasio urbano premium. Entrena con orden: reserva tu clase, revisa planes y mejora semana a semana.",
   },
 };

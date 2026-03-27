@@ -17,7 +17,7 @@ const bebas = Bebas_Neue({
 export const metadata: Metadata = {
   title: "ActiveFit Studio | Reservas de Clases",
   description:
-    "Landing premium para gimnasio: clases, planes, testimonios y formulario de reservas solo frontend.",
+    "Gimnasio urbano premium. Reserva tu clase, revisa planes y confirma por WhatsApp.",
 };
 
 export default function RootLayout({

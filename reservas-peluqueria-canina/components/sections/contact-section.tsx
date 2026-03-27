@@ -6,13 +6,16 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export function ContactSection() {
   return (
-    <section id="contacto" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+    <section
+      id="contacto"
+      className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8"
+    >
       <div className="grid gap-10 lg:grid-cols-2">
         <div>
           <SectionHeading
             eyebrow="Contacto"
             title="Todo lo que necesitas para reservar."
-            description="Datos editables para reutilizar el template con multiples clientes."
+            description="Te respondemos para confirmar y orientarte segun tu mascota."
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             <ContactCard icon={Clock3} label="Horario" value={siteConfig.hoursLabel} />
@@ -38,9 +41,9 @@ export function ContactSection() {
           </p>
           <h3 className="mt-5 font-display text-4xl">{siteConfig.logo.wordmarkBottom}</h3>
           <p className="mt-4 text-base leading-8 text-white/78">
-            Servicios claros y una reserva simple para dueños. Edita todo desde `config/` sin tocar componentes.
+            Servicios claros y una reserva simple para duenos. Si tu mascota es nerviosa, cuentanoslo y ajustamos el manejo.
           </p>
-          <a href="#reservas" className="btn-accent mt-8 justify-center">
+          <a href="#reservas" className="btn-accent focus-ring mt-8 justify-center">
             Reservar hora
           </a>
         </div>
@@ -62,10 +65,10 @@ function ContactCard({
 }) {
   const content = (
     <div className="rounded-[26px] border border-black/6 bg-white p-6 shadow-[0_16px_45px_rgba(21,21,21,0.06)]">
-      <div className="mb-4 inline-flex rounded-2xl bg-[color:rgba(30,75,55,0.08)] p-3 text-[var(--color-primary)]">
+      <div className="mb-4 inline-flex rounded-2xl bg-[color:rgba(var(--color-primary-rgb),0.08)] p-3 text-[var(--color-primary)]">
         <Icon size={18} />
       </div>
-      <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--color-secondary)]">
+      <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[color:rgba(var(--color-primary-rgb),0.82)]">
         {label}
       </p>
       <p className="mt-3 text-base leading-7 text-[var(--color-text)]">{value}</p>
@@ -80,3 +83,4 @@ function ContactCard({
     </a>
   );
 }
+

@@ -17,7 +17,7 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   title: "Patitas Spa | Reservas de Grooming",
   description:
-    "Landing moderna para peluqueria canina: servicios, testimonios y reservas solo frontend con WhatsApp.",
+    "Grooming premium para perros. Reserva el servicio ideal y confirma por WhatsApp.",
 };
 
 export default function RootLayout({

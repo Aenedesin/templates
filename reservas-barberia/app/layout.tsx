@@ -17,7 +17,7 @@ const cormorant = Cormorant_Garamond({
 export const metadata: Metadata = {
   title: "Urban Barber Club | Reservas",
   description:
-    "Landing premium para barberia: servicios editables, galeria, testimonios y formulario de reservas solo frontend.",
+    "Barberia premium urbana. Reserva tu servicio, elige fecha y hora, y confirma por WhatsApp.",
 };
 
 export default function RootLayout({

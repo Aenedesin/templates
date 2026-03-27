@@ -26,7 +26,7 @@ export const siteConfig: SiteConfig = {
     wordmarkBottom: "Barber Club",
   },
   hoursLabel: "Lunes a domingo 11:00 - 21:00",
-  addressLabel: "Direccion editable 123, Ciudad",
+  addressLabel: "Av. Central 123, Ciudad",
   email: "contacto@urbanbarberclub.com",
   socials: {
     instagramHandle: "@urbanbarberclub",

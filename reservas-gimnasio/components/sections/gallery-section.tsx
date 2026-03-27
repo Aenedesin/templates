@@ -9,7 +9,7 @@ export function GallerySection() {
       <SectionHeading
         eyebrow="Galeria"
         title="Ambiente urbano, energia alta."
-        description="Imagenes locales en /public/images. Reemplaza los JPG sin tocar el layout."
+        description="Un estudio moderno, limpio y listo para entrenar fuerte."
         align="center"
       />
 

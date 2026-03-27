@@ -12,7 +12,7 @@ export function ContactSection() {
           <SectionHeading
             eyebrow="Contacto"
             title="Todo lo que necesitas para reservar."
-            description="Datos editables para reutilizar el template con multiples clientes."
+            description="Te dejamos los datos claros para que llegues sin dudas."
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             <ContactCard icon={Clock3} label="Horario" value={siteConfig.hoursLabel} />
@@ -38,9 +38,9 @@ export function ContactSection() {
           </p>
           <h3 className="mt-5 font-display text-4xl">Barber Club</h3>
           <p className="mt-4 text-base leading-8 text-white/78">
-            Cambia logo, textos, servicios e imagenes desde `config/` sin tocar componentes.
+            Si necesitas una recomendacion rapida de servicio o estilo, escribenos por WhatsApp y te guiamos.
           </p>
-          <a href="#reservas" className="btn-accent mt-8 justify-center">
+          <a href="#reservas" className="btn-accent focus-ring mt-8 justify-center">
             Reservar
           </a>
         </div>

@@ -23,7 +23,6 @@ export const faq: FaqItem[] = [
     id: "faq-4",
     question: "Que incluye el servicio premium?",
     answer:
-      "Normalmente incluye corte, barba y terminacion con styling. Puedes editar los servicios y sus detalles en la configuracion del proyecto.",
+      "Normalmente incluye corte, barba y terminacion con styling. Si quieres algo personalizado, cuentanos por WhatsApp y lo adaptamos.",
   },
 ];
-

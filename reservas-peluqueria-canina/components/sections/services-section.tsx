@@ -9,8 +9,8 @@ export function ServicesSection() {
     <section id="servicios" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Servicios"
-        title="Servicios editables con precios claros."
-        description="Cambia precios, duracion e imagenes desde configuracion. Las tarjetas se adaptan solas."
+        title="Servicios y precios claros."
+        description="Selecciona el cuidado ideal y reserva en segundos."
       />
 
       <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">

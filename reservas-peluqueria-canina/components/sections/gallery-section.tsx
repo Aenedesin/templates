@@ -8,8 +8,8 @@ export function GallerySection() {
     <section id="galeria" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <SectionHeading
         eyebrow="Galeria"
-        title="Imagenes reemplazables desde /public/images."
-        description="No usamos URLs externas. Cambia los archivos JPG manteniendo los mismos nombres."
+        title="Un espacio limpio y acogedor."
+        description="Cuidado profesional con un trato calmado y cercano."
         align="center"
       />
 

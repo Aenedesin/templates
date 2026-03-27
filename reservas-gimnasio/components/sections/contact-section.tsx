@@ -12,7 +12,7 @@ export function ContactSection() {
           <SectionHeading
             eyebrow="Contacto"
             title="Todo lo que necesitas para agendar tu clase."
-            description="Datos comerciales editables. Ideal para confirmar por WhatsApp mientras se integra agenda real."
+            description="Te respondemos rapido para confirmar cupos y resolver dudas."
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             <ContactCard icon={Clock3} label="Horario" value={siteConfig.hoursLabel} />
@@ -38,9 +38,9 @@ export function ContactSection() {
           </p>
           <h3 className="mt-5 font-display text-4xl">{siteConfig.logo.wordmarkBottom}</h3>
           <p className="mt-4 text-base leading-8 text-white/78">
-            Reserva desde el celular y llega a entrenar con todo listo. Clases y planes editables para vender mejor.
+            Reserva desde el celular y llega a entrenar con todo listo. Si es tu primera vez, te recomendamos una clase segun tu nivel.
           </p>
-          <a href="#reservas" className="btn-accent mt-8 justify-center">
+          <a href="#reservas" className="btn-accent focus-ring mt-8 justify-center">
             Reservar clase
           </a>
         </div>

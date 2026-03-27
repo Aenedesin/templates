@@ -10,15 +10,15 @@ export function ReservationSection() {
             <SectionHeading
               eyebrow="Reservas"
               title="Prepara tu solicitud en menos de un minuto."
-              description="Solo frontend por ahora: validamos, simulamos envio y dejamos un mensaje listo para WhatsApp."
+              description="Elige servicio, fecha y hora, y confirma por WhatsApp."
             />
 
             <div className="rounded-[30px] border border-black/6 bg-[var(--color-primary)] p-7 text-white shadow-[0_22px_70px_rgba(30,75,55,0.2)]">
               <p className="text-sm uppercase tracking-[0.28em] text-[var(--color-accent)]">
-                Sin backend
+                Atencion con calma
               </p>
               <p className="mt-5 text-base leading-8 text-white/82">
-                Este template esta listo para conectar una agenda real despues. Por ahora, el objetivo es vender confianza y convertir desde el celular.
+                Si tu mascota es nerviosa o tiene cuidados especiales, cuentanoslo. Confirmamos por WhatsApp y ajustamos el manejo para que sea una buena experiencia.
               </p>
             </div>
           </div>
